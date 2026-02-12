@@ -1,0 +1,166 @@
+{
+    "Produtos": [
+        {
+            "IdProduto": 2,
+            "Nome": "Monitor 165HZ",
+            "Valor": 700,
+            "Quantidade": 21
+        },
+        {
+            "IdProduto": 3,
+            "Nome": "Teclado Gamer ",
+            "Valor": 19,
+            "Quantidade": 13
+        },
+        {
+            "IdProduto": 4,
+            "Nome": "Cadeira Gamer",
+            "Valor": 345,
+            "Quantidade": 12
+        },
+        {
+            "IdProduto": 5,
+            "Nome": "Fone bluetooth",
+            "Valor": 75,
+            "Quantidade": 8
+        },
+        {
+            "IdProduto": 6,
+            "Nome": "Fonte ",
+            "Valor": 300,
+            "Quantidade": 19
+        },
+        {
+            "Nome": "Cabo usb",
+            "Valor": 10.0,
+            "Quantidade": 10
+        },
+        {
+            "Nome": "Cabo hdmi",
+            "Valor": 25.0,
+            "Quantidade": 20
+        },
+        {
+            "Nome": "Pendrive",
+            "Valor": 30.0,
+            "Quantidade": 20
+        },
+        {
+            "Nome": "Arduino",
+            "Valor": 25.0,
+            "Quantidade": 20
+        },
+        {
+            "Nome": "Cachorro quente tecnologico",
+            "Valor": 50.0,
+            "Quantidade": 6
+        }
+    ],
+    "Clientes": [
+        {
+            "IdCliente": 1,
+            "Nome": "Emanuele",
+            "Idade": 23,
+            "CPF": "16179659010"
+        },
+        {
+            "IdCliente": 2,
+            "Nome": "Kaynan",
+            "Idade": 20,
+            "CPF": "08832308010"
+        },
+        {
+            "IdCliente": 3,
+            "Nome": "Anderson",
+            "Idade": 20,
+            "CPF": "24983340092"
+        },
+        {
+            "IdCliente": 4,
+            "Nome": "Douglas",
+            "Idade": 19,
+            "CPF": "12345678971"
+        },
+        {
+            "IdCliente": 5,
+            "Nome": "Eduardo",
+            "Idade": 20,
+            "CPF": "12312312312"
+        },
+        {
+            "IdCliente": 6,
+            "Nome": "Luccas",
+            "Idade": 20,
+            "CPF": "10293876453"
+        },
+        {
+            "IdCliente": 7,
+            "Nome": "Ronaldo",
+            "Idade": 20,
+            "CPF": "19028765347"
+        },
+        {
+            "IdCliente": 8,
+            "Nome": "emerson",
+            "Idade": 69,
+            "CPF": "12312312312"
+        },
+        {
+            "IdCliente": 9,
+            "Nome": "Joao canejo",
+            "Idade": 315,
+            "CPF": "22222222222"
+        },
+        {
+            "IdCliente": 10,
+            "Nome": "Daniel",
+            "Idade": 25,
+            "CPF": "19218928971"
+        }
+    ],
+    "Vendas": [
+        {
+            "ClienteId": 12,
+            "ClienteNome": "Guilherme",
+            "Itens": [
+                {
+                    "Produto": "Acer aspire 5",
+                    "Quantidade": 1,
+                    "ValorUnitario": 2500,
+                    "Subtotal": 2500
+                }
+            ],
+            "Total": 2500,
+            "DataHora": "24/11/2025 20:45:31"
+        },
+        {
+            "ClienteId": 10,
+            "ClienteCPF": "12345645612",
+            "ClienteNome": "Guilherme",
+            "Itens": [
+                {
+                    "Produto": "plmds",
+                    "Quantidade": 1,
+                    "ValorUnitario": 101.0,
+                    "Subtotal": 101.0
+                }
+            ],
+            "Total": 101.0,
+            "DataHora": "25/11/2025 00:21:44"
+        },
+        {
+            "ClienteCPF": "19218928971",
+            "ClienteNome": "Daniel",
+            "Itens": [
+                {
+                    "Produto": "Arduino",
+                    "Quantidade": 5,
+                    "ValorUnitario": 25.0,
+                    "Subtotal": 125.0
+                }
+            ],
+            "Total": 125.0,
+            "DataHora": "25/11/2025 19:37:14"
+        }
+    ]
+}
